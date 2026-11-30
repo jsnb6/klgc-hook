@@ -1,8 +1,8 @@
 {
-  "versionCode": 161,
-  "versionName": "1.5.3",
+  "versionCode": 162,
+  "versionName": "1.5.4",
   "minSupported": 145,
   "force": false,
-  "url": "https://github.com/jsnb6/klgc-hook/releases/download/v1.5.3/klgc-hook-v1.5.3.apk",
-  "note": "· 新增检查版本更新：打开应用或面板时自动检查，间隔 30 分钟\n· 优化 UI，修复可能导致崩溃的问题"
+  "url": "https://github.com/jsnb6/klgc-hook/releases/download/v1.5.4/klgc-hook-v1.5.4.apk",
+  "note": "· 4K 画质解锁已失效，已移除该开关\n· 为防止功能被快速和谐，本项目不再更新\n· 后续所有更新仅我个人使用，不再公开"
 }
